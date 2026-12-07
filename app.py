@@ -11,7 +11,7 @@ st.sidebar.header("Configuration")
 api_key = st.sidebar.text_input("Enter your Groq API key", type="password")
 st.sidebar.caption("Get a free key at console.groq.com")
 
-MODEL = "llama-3.3-70b-versatile"   # free Groq model
+MODEL = "openai/gpt-oss-120b"       # free Groq model
 MAX_CHARS = 15000                   # keep the transcript short for the free limits
 
 # ---------- Cell 2: Memory for the app (session state) ----------
